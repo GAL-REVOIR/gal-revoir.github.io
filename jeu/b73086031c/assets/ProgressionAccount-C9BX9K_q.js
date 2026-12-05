@@ -1,0 +1,1 @@
+import{do as e,ji as t,oa as n,us as r}from"./index-CZPlNBPI.js";async function i(){if(!await t())return{kind:`signed_out`};let n=await e();return n===!1?{kind:`unknown`}:await a(n)?{kind:`signed_in`,me:n}:{kind:`signed_out`}}async function a(e){return r(e.user)?!0:n.isOnGamePortal()&&await n.getUserProfile()!==null}export{i as n,a as t};
