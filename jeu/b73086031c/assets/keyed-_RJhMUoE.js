@@ -1,0 +1,1 @@
+import{Ht as e,Ut as t,at as n,ta as r}from"./index-CZPlNBPI.js";var i=e(class extends t{constructor(){super(...arguments),this.key=r}render(e,t){return this.key=e,t}update(e,[t,r]){return t!==this.key&&(n(e),this.key=t),r}});export{i as t};
