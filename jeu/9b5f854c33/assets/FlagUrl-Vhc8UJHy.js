@@ -1,0 +1,1 @@
+import{as as e}from"./index-TpVpnCcU.js";function t(t){if(t===null)return null;try{return e(`flags/${t}.svg`)}catch{return null}}export{t};

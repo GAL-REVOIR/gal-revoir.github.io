@@ -1,0 +1,1 @@
+import{Bc as e,Wo as t,sc as n,xs as r}from"./index-TpVpnCcU.js";async function i(){if(!await r())return{kind:`signed_out`};let t=await e();return t===!1?{kind:`unknown`}:await a(t)?{kind:`signed_in`,me:t}:{kind:`signed_out`}}async function a(e){return t(e.user)?!0:n.isOnGamePortal()&&await n.getUserProfile()!==null}export{i as n,a as t};
